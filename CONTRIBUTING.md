@@ -120,7 +120,7 @@ npm --prefix cli run verify:data        # data gate: CSV + semantic + agent guid
 python3 -m pytest .claude/skills -q     # skill regression tests
 cd cli && npx playwright test           # rendered-guide contract tests
                                         # (needs: npm ci && npx playwright install chromium)
-cd gallery && npm test                  # gallery tests
+cd ../gallery && npm test               # gallery tests
 
 # 7. Push your branch
 git push -u origin feat/your-feature-name
