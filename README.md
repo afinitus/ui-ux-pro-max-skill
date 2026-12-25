@@ -644,6 +644,7 @@ cd ../gallery && npm test
 
 # 5. Build and test CLI
 # `npm run build` uses Bun when available and falls back to TypeScript compiler output after `npm ci`.
+cd ../cli
 npm run build
 node dist/index.js init --ai claude --offline  # Test in a temp folder
 node dist/index.js init --ai claude --dry-run  # Preview install actions (no writes)
