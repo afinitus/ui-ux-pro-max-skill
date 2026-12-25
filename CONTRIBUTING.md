@@ -78,7 +78,7 @@ Add a new entry to `src/ui-ux-pro-max/data/styles.csv`. Each row needs:
 Add entries to `src/ui-ux-pro-max/data/colors.csv`. Match the existing format (primary, secondary, CTA, background, text, notes).
 
 ### 🏭 New Industry Reasoning Rules
-Add rules to `src/ui-ux-pro-max/data/rules.csv`. Each rule needs a product type, recommended pattern, style priority, color mood, typography mood, key effects, and anti-patterns.
+Add rules to `src/ui-ux-pro-max/data/ui-reasoning.csv`. Each rule needs a product type, recommended pattern, style priority, color mood, typography mood, key effects, and anti-patterns.
 
 ### 🌍 Translations
 Translate `README.md` into your language and save it as `README.[lang].md` (e.g., `README.zh.md`, `README.es.md`).
