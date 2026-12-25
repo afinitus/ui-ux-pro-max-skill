@@ -15,4 +15,5 @@ if (result.error) {
   console.error(`Failed to start ${cmd}: ${result.error.message}`);
   process.exit(1);
 }
-process.exit(result.status ?? 0);
+// status is null when a signal ended Python (segfault, OOM kill, Ctrl+C): that is a failure.
+process.exit(result.status ?? 1);
