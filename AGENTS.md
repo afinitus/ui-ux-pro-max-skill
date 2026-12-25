@@ -63,7 +63,7 @@ Stack-specific guidance:
 ```bash
 python3 .agents/skills/ui-ux-pro-max/scripts/search.py "<query>" --stack <stack>
 ```
-Supported stacks (22 total) include, e.g.: `html-tailwind`, `react`, `nextjs`, `astro`, `vue`, `nuxtjs`, `nuxt-ui`, `svelte`, `swiftui`, `react-native`, `flutter`, `shadcn`, `jetpack-compose`, `angular`, `laravel`, `wpf`, `winui`.
+Supported stacks (23 total) include, e.g.: `html-tailwind`, `react`, `nextjs`, `astro`, `vue`, `nuxtjs`, `nuxt-ui`, `svelte`, `swiftui`, `react-native`, `flutter`, `shadcn`, `jetpack-compose`, `angular`, `laravel`, `wpf`, `winui`.
 
 ---
 
